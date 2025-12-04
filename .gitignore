@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+asteroid_db/
+*.db
+.vscode/
+.DS_Store
+data/raw/
+data/clean/
